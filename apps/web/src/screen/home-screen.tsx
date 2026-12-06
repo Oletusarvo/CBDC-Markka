@@ -20,12 +20,12 @@ export function HomeScreen() {
         className='pointer-events-none absolute -bottom-28 -right-20 h-80 w-80 rounded-full bg-cyan-300/30 blur-3xl'
       />
 
-      <div className='flex flex-col gap-4 items-center'>
-        <AppIcon />
-        <h1 className='text-gray-900 font-semibold text-2xl'>CBDC-Markka</h1>
-      </div>
+      <div className='relative w-full max-w-sm rounded-3xl border border-white/70 bg-white/75 p-6 shadow-xl shadow-indigo-950/10 backdrop-blur-xl sm:p-8 flex flex-col gap-8'>
+        <div className='flex flex-col gap-3 items-center'>
+          <AppIcon />
+          <h1 className='text-gray-900 font-semibold text-2xl'>CBDC-Markka</h1>
+        </div>
 
-      <div className='relative w-full max-w-sm rounded-3xl border border-white/70 bg-white/75 p-6 shadow-xl shadow-indigo-950/10 backdrop-blur-xl sm:p-8'>
         <div className='flex flex-col gap-3'>
           {status === "unauthenticated" ? (
             <>
